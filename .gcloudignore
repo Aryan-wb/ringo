@@ -7,8 +7,6 @@ backend
 .env.*
 *.log
 tsconfig.tsbuildinfo
-READY_PROMPTS.md
-ai_prompts
 qa
 .claude
 .tools

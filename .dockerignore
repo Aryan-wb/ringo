@@ -8,8 +8,6 @@ frontend.stdout.log
 frontend.stderr.log
 *.log
 README.md
-READY_PROMPTS.md
-ai_prompts
 qa
 .claude
 .tools

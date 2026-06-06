@@ -1,6 +1,6 @@
-# Ringo — Missed-Call Auto-Responder SaaS
+# Ripe Lead — Missed-Call Auto-Responder SaaS
 
-Ringo answers missed calls with a friendly SMS in under 12 seconds, books appointments, and drops leads into your inbox.
+Ripe Lead answers missed calls with a friendly SMS in under 12 seconds, books appointments, and drops leads into your inbox.
 
 **Stack:** Next.js 14 · Flask · PostgreSQL · Twilio · Stripe
 
@@ -11,9 +11,9 @@ Ringo answers missed calls with a friendly SMS in under 12 seconds, books appoin
 ### 1. PostgreSQL
 
 ```sql
-CREATE USER ringo_user WITH PASSWORD 'ringo123';
-CREATE DATABASE ringo OWNER ringo_user;
-GRANT ALL ON SCHEMA public TO ringo_user;
+CREATE USER ripelead_user WITH PASSWORD 'ripelead123';
+CREATE DATABASE ripelead OWNER ripelead_user;
+GRANT ALL ON SCHEMA public TO ripelead_user;
 ```
 
 ### 2. Backend

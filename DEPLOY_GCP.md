@@ -1,4 +1,4 @@
-# Deploy Ringo To Google Cloud Run
+# Deploy Ripe Lead To Google Cloud Run
 
 This repo deploys as two Cloud Run services:
 

@@ -20,7 +20,7 @@ function pad(s: string, n: number): string {
 
 async function main() {
   console.log(`\n${BOLD}${CYAN}╔══════════════════════════════════════════════════╗${RESET}`);
-  console.log(`${BOLD}${CYAN}║          Ringo QA Test Suite                     ║${RESET}`);
+  console.log(`${BOLD}${CYAN}║          Ripe Lead QA Test Suite                 ║${RESET}`);
   console.log(`${BOLD}${CYAN}╚══════════════════════════════════════════════════╝${RESET}\n`);
   console.log(`${DIM}Running tests against http://localhost:5000 and http://localhost:3000${RESET}`);
   console.log(`${DIM}Started at ${new Date().toLocaleString()}${RESET}\n`);
@@ -31,7 +31,7 @@ async function main() {
   let totalFail = 0;
   const failedLines: string[] = [];
   const reportLines: string[] = [
-    `Ringo QA Report — ${new Date().toISOString()}`,
+    `Ripe Lead QA Report — ${new Date().toISOString()}`,
     '='.repeat(60),
     '',
   ];
